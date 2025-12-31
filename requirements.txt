@@ -1,0 +1,18 @@
+# Pill Detection System
+
+This project detects and classifies pills using deep learning.
+
+## Features
+- Pill detection using YOLO
+- Custom trained dataset
+- Confidence score output
+
+## Tech Stack
+- Python
+- OpenCV
+- Ultralytics YOLO
+
+## How to Run
+```bash
+pip install -r requirements.txt
+python src/detect.py --image sample.jpg
